@@ -106,7 +106,6 @@ with torch.no_grad():
 
 The notebook's `predict_new_image(path)` also resizes the mask back to the original image size and plots the overlay.
 
-![Prediction on a custom image](assets/custom_image_prediction.png)
 
 ## Limitations
 
