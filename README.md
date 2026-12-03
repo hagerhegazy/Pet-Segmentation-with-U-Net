@@ -56,15 +56,6 @@ A standard U-Net with BatchNorm, about **7.8M parameters** (31 MB checkpoint).
 
 Training ran on a single GPU in Google Colab at roughly 32 s per epoch.
 
-## Repository contents
-
-```
-.
-├── Image_Segmentation.ipynb   # data, model, training, evaluation, inference
-├── best_unet.pth              # trained weights (state_dict)
-└── assets/                    # figures used in this README
-```
-
 ## Getting started
 
 ### Requirements
