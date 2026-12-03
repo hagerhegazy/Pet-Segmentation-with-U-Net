@@ -2,7 +2,8 @@
 
 A U-Net trained from scratch to segment cats and dogs from their background on the **Oxford-IIIT Pet** dataset. Given an RGB photo, the model outputs a binary mask of the pet (foreground vs. everything else).
 
-![Sample prediction](assets/sample_prediction.png)
+<img width="1374" height="768" alt="detected" src="https://github.com/user-attachments/assets/dc65b50e-2355-480c-a935-d88762475898" />
+
 
 ## Results
 
