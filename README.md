@@ -5,7 +5,7 @@ A U-Net trained from scratch to segment cats and dogs from their background on t
 <img width="1489" height="362" alt="custom_image_prediction" src="https://github.com/user-attachments/assets/c528f40f-2820-4f84-bc61-52e0a60ca833" />
 
 ## Notebook
-https://nbviewer.org/github/hagerhegazy/Object-Detection-with-YOLOv8-image-and-video/blob/main/Object_detection.ipynb
+(https://nbviewer.org/github/hagerhegazy/Pet-Segmentation-with-U-Net/blob/main/Image_Segmentation.ipynb)
 
 ## Results
 
